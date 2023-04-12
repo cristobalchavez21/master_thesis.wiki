@@ -6,6 +6,6 @@ In studies looking for long-lived dark photons that produce displaced jet signat
 
 
 ## Documents
-* [Thesis](https://repositorio.uc.cl/handle/11534/66544)
+* [Thesis](https://drive.google.com/drive/folders/1XrZxijivYORR6qEWoWKUuGos33NDgi7S?usp=sharing), [University Repository](https://repositorio.uc.cl/handle/11534/66544)
 * [Presentation](https://drive.google.com/file/d/121evqAkdBJwCyFPvz6m2-4dNfv5_HXGl/view?usp=sharing)
 * [Poster](https://drive.google.com/file/d/1uINoev60reshWnzJrJ6allXfMxhYhuvE/view?usp=sharing)
